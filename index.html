@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f3eee6"><title>بيتنا العصري | BAYTNA ALASRI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="#">ب <span><b>بيتنا العصري</b><small>BAYTNA ALASRI</small></span></a><nav><a href="#home">الرئيسية</a><a href="#products">المنتجات</a><a href="#about">من نحن</a></nav><div><button id="language">EN</button><button id="openCart">السلة <b id="count">0</b></button></div></header>
+<main>
+<section class="hero" id="home"><div><small class="eyebrow">تفاصيل تصنع فرقاً</small><h1>خلّي بيتك<br>يحچي عن ذوقك.</h1><p>اختيارات عصرية ولمسات أنيقة تضيف لبيتك جمالاً وراحة.</p><a class="button" href="#products">تسوّق الآن ↙</a></div><div class="art"><div class="sun"></div><div class="arch"></div><div class="vase"></div><div class="stem"></div><small>A HOME, A FEELING.</small></div></section>
+<section class="benefits"><span>اختيارات عصرية</span><span>الدفع عند الاستلام</span><span>نهتم بتفاصيل طلبك</span></section>
+<section id="products" class="products"><div class="heading"><div><small class="eyebrow">EXPLORE OUR COLLECTION</small><h2>منتجاتنا</h2></div><input id="search" placeholder="ابحث عن منتج..."></div><div id="categories"></div><div class="grid" id="grid"><div class="empty"><h3>قريباً…</h3><p>نعمل على إضافة منتجاتنا. تابعونا!</p></div></div></section>
+<section id="about" class="about"><small class="eyebrow">BAYTNA ALASRI</small><h2>الجمال يبدأ من البيت.</h2><p>بيتكم يستحق تفاصيل أجمل. اكتشفوا اختياراتنا التي تجمع بين البساطة والأناقة.</p></section>
+</main><footer><b>بيتنا العصري · BAYTNA ALASRI</b><a href="https://www.tiktok.com/@bitna.alasri" target="_blank">TikTok ↗</a></footer>
+<div class="shade" id="shade"></div><aside id="cart"><button id="closeCart" class="x">×</button><h2>سلة التسوق</h2><div id="cartItems">سلتك فارغة حالياً.</div><hr><b id="total">0 د.ع</b><button class="button" id="checkout">إكمال الطلب</button></aside>
+<dialog id="order"><form id="orderForm"><button type="button" class="x" id="closeOrder">×</button><h2>معلومات التوصيل</h2><p>الدفع نقداً عند الاستلام.</p><input name="name" required placeholder="الاسم الكامل"><input name="phone" required placeholder="رقم الهاتف" inputmode="tel"><textarea name="address" required placeholder="المحافظة والمنطقة والعنوان"></textarea><button class="button">تأكيد الطلب</button><p id="message"></p></form></dialog>
+<script src="app.js"></script>
+</body></html>
